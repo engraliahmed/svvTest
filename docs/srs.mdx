@@ -1,0 +1,16 @@
+# Software Requirements Specification (SRS) Review
+
+This document contains the improved version of the system requirements after identifying defects in the original draft.
+
+## 🔍 Requirements Improvement Table
+
+| ID | Original (Imperfect) Requirement | Issues | Improved Requirement (SMART) |
+| :--- | :--- | :--- | :--- |
+| **01** | The system should be user-friendly. | Ambiguous | The system shall comply with WCAG 2.1 Level AA accessibility standards. |
+| **02** | The system shall store student records safely. | Vague | The system shall encrypt student records using AES-256 and store them in a secure SQL database. |
+| **03** | The system should load quickly. | Not Measurable | The login page shall load in less than 2.0 seconds under a 5Mbps connection. |
+| **04** | The system shall allow users to register, login, and manage profile. | Not Atomic | **4.1:** The system shall allow new users to register via email verification. <br/> **4.2:** The system shall allow users to edit their profile photo and bio. |
+| **05** | The system shall send notifications. | Incomplete | The system shall send an automated email to the student within 60 seconds of a fee payment confirmation. |
+
+---
+*Verified against: Clear, Complete, Testable, and Atomic criteria.*
